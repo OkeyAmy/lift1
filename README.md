@@ -1,8 +1,4 @@
-Here is the **fully formatted `README.md` in proper Markdown**, ready to paste directly into your GitHub repository.
 
----
-
-````markdown
 # Lift — Autonomous SDG Marketing Agent
 
 Lift is an **agentic AI system built with OpenClaw** that detects viral conversations related to the **UN Sustainable Development Goals (SDGs)** and converts them into actionable campaigns distributed across messaging platforms.
