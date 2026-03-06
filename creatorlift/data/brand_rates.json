@@ -1,0 +1,41 @@
+{
+  "last_updated": "2026-03-05",
+  "tiers": {
+    "nano": {
+      "followers_range": "500-5000",
+      "food_lifestyle": { "feed_post": [15000, 40000], "story": [5000, 15000], "reel": [20000, 50000] },
+      "tech_fintech":   { "feed_post": [20000, 60000], "story": [8000, 20000],  "reel": [25000, 70000] },
+      "health":         { "feed_post": [15000, 45000], "story": [5000, 15000],  "reel": [20000, 55000] },
+      "education":      { "feed_post": [10000, 35000], "story": [4000, 12000],  "reel": [15000, 45000] },
+      "fashion_beauty": { "feed_post": [18000, 50000], "story": [6000, 18000],  "reel": [22000, 60000] }
+    },
+    "micro": {
+      "followers_range": "5000-20000",
+      "food_lifestyle": { "feed_post": [40000, 120000],  "story": [15000, 40000],  "reel": [50000, 150000]  },
+      "tech_fintech":   { "feed_post": [60000, 200000],  "story": [20000, 60000],  "reel": [70000, 250000]  },
+      "health":         { "feed_post": [45000, 130000],  "story": [15000, 45000],  "reel": [55000, 165000]  },
+      "education":      { "feed_post": [35000, 100000],  "story": [12000, 35000],  "reel": [40000, 120000]  },
+      "fashion_beauty": { "feed_post": [50000, 150000],  "story": [18000, 50000],  "reel": [60000, 180000]  }
+    },
+    "mid": {
+      "followers_range": "20000-50000",
+      "food_lifestyle": { "feed_post": [120000, 300000], "story": [40000, 100000], "reel": [150000, 400000] },
+      "tech_fintech":   { "feed_post": [200000, 500000], "story": [60000, 150000], "reel": [250000, 600000] },
+      "health":         { "feed_post": [130000, 320000], "story": [40000, 100000], "reel": [160000, 420000] },
+      "education":      { "feed_post": [100000, 250000], "story": [30000, 80000],  "reel": [120000, 320000] },
+      "fashion_beauty": { "feed_post": [150000, 380000], "story": [50000, 120000], "reel": [180000, 480000] }
+    }
+  },
+  "sdg_priority_brands": [
+    { "brand": "Nestlé Nigeria",         "sdg": ["SDG 2","SDG 6"],      "score": 8, "niche": "food_lifestyle" },
+    { "brand": "Peak Milk (FrieslandCampina)", "sdg": ["SDG 2","SDG 3"], "score": 7, "niche": "food_lifestyle" },
+    { "brand": "Cowbell / Promasidor",   "sdg": ["SDG 2"],               "score": 6, "niche": "food_lifestyle" },
+    { "brand": "Indomie / De United Foods", "sdg": ["SDG 2","SDG 8"],   "score": 6, "niche": "food_lifestyle" },
+    { "brand": "Flutterwave",            "sdg": ["SDG 8","SDG 10"],      "score": 9, "niche": "tech_fintech"   },
+    { "brand": "PiggyVest",              "sdg": ["SDG 8","SDG 1"],       "score": 8, "niche": "tech_fintech"   },
+    { "brand": "Kuda Bank",              "sdg": ["SDG 8","SDG 10"],      "score": 8, "niche": "tech_fintech"   },
+    { "brand": "MTN Nigeria",            "sdg": ["SDG 8","SDG 4"],       "score": 7, "niche": "tech_fintech"   },
+    { "brand": "Zaron Cosmetics",        "sdg": ["SDG 5","SDG 8"],       "score": 7, "niche": "fashion_beauty" },
+    { "brand": "Chi Limited / Chivita",  "sdg": ["SDG 2","SDG 3"],       "score": 7, "niche": "food_lifestyle" }
+  ]
+}

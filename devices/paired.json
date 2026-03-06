@@ -1,0 +1,74 @@
+{
+  "b3ccb828321b74e56905f62a57e01fa95c2dd765a8a860c78806d1f744b4644a": {
+    "deviceId": "b3ccb828321b74e56905f62a57e01fa95c2dd765a8a860c78806d1f744b4644a",
+    "publicKey": "JRZjrwL8bHM1mcGbc9tOSymEhnOyg0Eytt_mZQKjOhs",
+    "platform": "linux",
+    "clientId": "cli",
+    "clientMode": "cli",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read",
+      "operator.admin",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.read",
+      "operator.admin"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "vWGR6w4QcrqG2Hh4mRDgcqkipPjHcDVVJmdU_Hrxmmg",
+        "role": "operator",
+        "scopes": [
+          "operator.admin"
+        ],
+        "createdAtMs": 1772662962757,
+        "rotatedAtMs": 1772662971856,
+        "lastUsedAtMs": 1772738044013
+      }
+    },
+    "createdAtMs": 1772662962756,
+    "approvedAtMs": 1772662971856
+  },
+  "812b08a2ef0aa904411058790a965e9a64de5eff45ecbc9ef20bceab399a2ed2": {
+    "deviceId": "812b08a2ef0aa904411058790a965e9a64de5eff45ecbc9ef20bceab399a2ed2",
+    "publicKey": "2__T0V0pF0_x4KU7UU08Ly5OuHkQJcCzszaaz_bZjuw",
+    "platform": "Linux x86_64",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "nzBYjrg97skJ6LxGfU20BGWoWM4IcKnDKerU_MpPL4A",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1772711258850,
+        "lastUsedAtMs": 1772745574819
+      }
+    },
+    "createdAtMs": 1772711258849,
+    "approvedAtMs": 1772711258849
+  }
+}

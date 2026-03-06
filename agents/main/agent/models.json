@@ -1,0 +1,102 @@
+{
+  "providers": {
+    "custom-api-flock-io": {
+      "baseUrl": "https://api.flock.io/v1",
+      "apiKey": "sk-7G0Cxl6AvztMxa7gt2Ppng",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "qwen3-30b-a3b-instruct-qmxai",
+          "name": "qwen3-30b-a3b-instruct-qmxai (Custom Provider)",
+          "api": "openai-completions",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 16000,
+          "maxTokens": 4096
+        },
+        {
+          "id": "deepseek-v3.2",
+          "name": "deepseek-v3.2 (Custom Provider)",
+          "api": "openai-completions",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 16000,
+          "maxTokens": 4096
+        },
+        {
+          "id": "kimi-k2-thinking",
+          "name": "kimi-k2-thinking (Custom Provider)",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 16000,
+          "maxTokens": 4096,
+          "api": "openai-completions"
+        }
+      ]
+    },
+    "flock": {
+      "baseUrl": "https://api.flock.io/v1",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "kimi-k2-thinking",
+          "name": "kimi-k2-thinking (FLock)",
+          "contextWindow": 16000,
+          "maxTokens": 4096,
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "api": "openai-completions"
+        },
+        {
+          "id": "deepseek-v3.2",
+          "name": "deepseek-v3.2 (FLock)",
+          "contextWindow": 16000,
+          "maxTokens": 4096,
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "api": "openai-completions"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "campaign_id": "camp_001_20260305",
+  "report_date": "2026-03-05T21:21:48.238223Z",
+  "performance_summary": {
+    "impact_score": 6.97,
+    "reach": 8500,
+    "engagement_rate": 8.2,
+    "total_engagements": 697,
+    "issue_relevance": 1.0
+  },
+  "sdg_impact": {
+    "aligned_goals": [
+      "SDG 12",
+      "SDG 13"
+    ],
+    "contribution_score": 1.0
+  },
+  "content_performance": [
+    {
+      "content_type": "instagram_post",
+      "post_url": "https://instagram.com/p/test_post_1",
+      "delivery_date": "2026-03-05",
+      "status": "posted"
+    },
+    {
+      "content_type": "instagram_story",
+      "delivery_date": "2026-03-05",
+      "status": "posted",
+      "story_views": 3200
+    }
+  ],
+  "key_insights": [
+    "Campaign achieved 7.0/100 impact score",
+    "Reached 8,500 people with 8.2% engagement",
+    "Aligned with 2 SDG goals"
+  ]
+}

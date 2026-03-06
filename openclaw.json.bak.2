@@ -1,0 +1,253 @@
+{
+  "meta": {
+    "lastTouchedVersion": "2026.3.2",
+    "lastTouchedAt": "2026-03-05T13:50:47.777Z"
+  },
+  "wizard": {
+    "lastRunAt": "2026-03-05T13:08:38.204Z",
+    "lastRunVersion": "2026.3.2",
+    "lastRunCommand": "doctor",
+    "lastRunMode": "local"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "custom-api-flock-io": {
+        "baseUrl": "https://api.flock.io/v1",
+        "apiKey": "sk-WKuHEoEF7nuURaiU_NPymg",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "qwen3-30b-a3b-instruct-qmxai",
+            "name": "qwen3-30b-a3b-instruct-qmxai (Custom Provider)",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 16000,
+            "maxTokens": 4096
+          },
+          {
+            "id": "deepseek-v3.2",
+            "name": "deepseek-v3.2 (Custom Provider)",
+            "api": "openai-completions",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 16000,
+            "maxTokens": 4096
+          },
+          {
+            "id": "kimi-k2-thinking",
+            "name": "kimi-k2-thinking (Custom Provider)",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 16000,
+            "maxTokens": 4096
+          }
+        ]
+      },
+      "flock": {
+        "baseUrl": "https://api.flock.io/v1",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "kimi-k2-thinking",
+            "name": "kimi-k2-thinking (FLock)",
+            "contextWindow": 16000,
+            "maxTokens": 4096
+          },
+          {
+            "id": "deepseek-v3.2",
+            "name": "deepseek-v3.2 (FLock)",
+            "contextWindow": 16000,
+            "maxTokens": 4096
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "custom-api-flock-io/kimi-k2-thinking"
+      },
+      "models": {
+        "custom-api-flock-io/qwen3-30b-a3b-instruct-qmxai": {},
+        "custom-api-flock-io/deepseek-v3.2": {},
+        "custom-api-flock-io/kimi-k2-thinking": {}
+      },
+      "workspace": "/home/ubuntu/.openclaw/workspace",
+      "compaction": {
+        "mode": "safeguard"
+      },
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      }
+    },
+    "list": [
+      {
+        "id": "main",
+        "name": "Lift — CreatorLift Orchestrator",
+        "workspace": "/home/ubuntu/.openclaw/workspace-main",
+        "model": "kimi-k2-thinking",
+        "tools": {
+          "profile": "minimal",
+          "alsoAllow": [
+            "read",
+            "write",
+            "edit",
+            "process",
+            "exec",
+            "web_search",
+            "memory_get",
+            "memory_search",
+            "subagents",
+            "browser",
+            "canvas",
+            "sessions_spawn",
+            "web_fetch",
+            "cron",
+            "gateway",
+            "nodes",
+            "agents_list",
+            "image",
+            "sessions_send",
+            "sessions_history",
+            "sessions_list",
+            "message"
+          ]
+        }
+      },
+      {
+        "id": "scout",
+        "name": "CreatorLift Scout",
+        "workspace": "/home/ubuntu/.openclaw/workspace-scout",
+        "model": "kimi-k2-thinking"
+      },
+      {
+        "id": "profiler",
+        "name": "CreatorLift Profiler",
+        "workspace": "/home/ubuntu/.openclaw/workspace-profiler",
+        "model": "kimi-k2-thinking"
+      },
+      {
+        "id": "writer",
+        "name": "CreatorLift Writer",
+        "workspace": "/home/ubuntu/.openclaw/workspace-writer",
+        "model": "kimi-k2-thinking"
+      },
+      {
+        "id": "dealmaker",
+        "name": "CreatorLift Dealmaker",
+        "workspace": "/home/ubuntu/.openclaw/workspace-dealmaker",
+        "model": "kimi-k2-thinking"
+      },
+      {
+        "id": "tracker",
+        "name": "CreatorLift Tracker",
+        "workspace": "/home/ubuntu/.openclaw/workspace-tracker",
+        "model": "kimi-k2-thinking"
+      }
+    ]
+  },
+  "tools": {
+    "profile": "messaging",
+    "agentToAgent": {
+      "enabled": true,
+      "allow": [
+        "main",
+        "scout",
+        "profiler",
+        "writer",
+        "dealmaker",
+        "tracker"
+      ]
+    }
+  },
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "hooks": {
+    "internal": {
+      "enabled": true,
+      "entries": {
+        "session-memory": {
+          "enabled": true
+        },
+        "command-logger": {
+          "enabled": true
+        },
+        "boot-md": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "dmPolicy": "pairing",
+      "botToken": "8239128459:AAF_ucXHuzvjfymSgDMi5dvbihIuemWaSAs",
+      "groupPolicy": "allowlist",
+      "streaming": "partial"
+    }
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "token": "03faebfd1843386cf02d1ac502a57f0708b47b1170f3b45f"
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "skills": {
+    "install": {
+      "nodeManager": "bun"
+    }
+  },
+  "plugins": {
+    "entries": {
+      "telegram": {
+        "enabled": true
+      }
+    }
+  }
+}

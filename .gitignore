@@ -1,0 +1,97 @@
+# =========================
+# Node Dependencies
+# =========================
+node_modules/
+.pnpm-store/
+.npm/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+*.log.*
+
+# =========================
+# Runtime / Generated Data
+# =========================
+workspace/
+workspace-main/
+workspace-writer/
+workspace-tracker/
+workspace-profiler/
+workspace-scout/
+workspace-dealmaker/
+workspace-publisher/
+
+memory/
+snap/
+cron/
+
+# =========================
+# Cache
+# =========================
+.cache/
+tmp/
+temp/
+*.cache
+
+# =========================
+# Build Output
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# System Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Git Submodules (avoid nested repo issues)
+# =========================
+.gitmodules
+
+# =========================
+# AI Model / Data Artifacts
+# =========================
+*.pt
+*.bin
+*.onnx
+*.ckpt
+*.safetensors
+models/
+
+# =========================
+# Database / Storage
+# =========================
+*.sqlite
+*.db
+*.sqlite3
+storage/
+
+# =========================
+# Uploads / Generated Files
+# =========================
+uploads/
+generated/

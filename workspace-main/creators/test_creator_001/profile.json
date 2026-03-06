@@ -1,0 +1,118 @@
+{
+  "creator_id": "test_creator_001",
+  "handle": "@test_creator",
+  "platform": "instagram",
+  "status": "success",
+  "registration_date": "2026-03-05T19:00:00Z",
+  "profile_data": {
+    "follower_count": 12400,
+    "following_count": 892,
+    "post_count": 287,
+    "bio": "Lifestyle | Sustainable Living | Port Harcourt 🌱\nDM for collabs | SDG Advocate",
+    "website": "linktr.ee/test_creator",
+    "is_verified": false,
+    "is_business_account": true,
+    "category": "Digital Creator"
+  },
+  "engagement_metrics": {
+    "average_likes": 892,
+    "average_comments": 67,
+    "engagement_rate": 7.8,
+    "last_30_days_posts": 12,
+    "story_views_average": 3400
+  },
+  "content_analysis": {
+    "primary_niche": "Sustainable Lifestyle",
+    "content_categories": [
+      "Sustainable Fashion",
+      "Eco-friendly Products",
+      "Zero Waste Tips",
+      "Local Business Features"
+    ],
+    "posting_frequency": "3-4 times per week",
+    "content_quality_score": 8.2,
+    "brand_affinity_indicators": [
+      "Sustainable brands",
+      "Local Nigerian businesses",
+      "Eco-friendly products"
+    ]
+  },
+  "audience_demographics": {
+    "age_range": "18-34",
+    "gender_split": {
+      "female": 68,
+      "male": 30,
+      "other": 2
+    },
+    "top_locations": [
+      "Port Harcourt, Nigeria",
+      "Lagos, Nigeria",
+      "Abuja, Nigeria"
+    ],
+    "audience_quality_score": 8.5
+  },
+  "sdg_alignment": {
+    "primary_sdgs": [
+      {
+        "sdg": 12,
+        "sdg_title": "Responsible Consumption and Production",
+        "relevance_score": 9.2,
+        "content_percentage": 45
+      },
+      {
+        "sdg": 13,
+        "sdg_title": "Climate Action",
+        "relevance_score": 8.7,
+        "content_percentage": 30
+      },
+      {
+        "sdg": 8,
+        "sdg_title": "Decent Work and Economic Growth",
+        "relevance_score": 7.8,
+        "content_percentage": 25
+      }
+    ],
+    "sdg_advocacy_score": 8.9,
+    "impact_indicators": [
+      "Regular sustainable product reviews",
+      "Partnerships with local eco-brands",
+      "Educational content on waste reduction"
+    ]
+  },
+  "contact_information": {
+    "email": "test.creator@email.com",
+    "whatsapp": "+2348012345678",
+    "location": "Port Harcourt, Nigeria",
+    "preferred_contact": "WhatsApp"
+  },
+  "brand_partnership_readiness": {
+    "overall_score": 8.4,
+    "strengths": [
+      "High engagement rate (7.8%)",
+      "Clear niche focus",
+      "Strong SDG alignment",
+      "Quality content production"
+    ],
+    "areas_for_growth": [
+      "Increase posting consistency",
+      "Expand story engagement",
+      "Develop media kit"
+    ],
+    "recommended_price_floor": 25000,
+    "currency": "NGN"
+  },
+  "recommended_first_brands": [
+    "GreenLife Nigeria",
+    "EcoStore Lagos",
+    "Sustainable Fashion NG"
+  ],
+  "scraping_metadata": {
+    "scraped_at": "2026-03-05T19:27:00Z",
+    "data_sources": [
+      "Instagram public profile",
+      "Engagement analytics",
+      "Content analysis"
+    ],
+    "confidence_score": 8.6
+  }
+}

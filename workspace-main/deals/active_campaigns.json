@@ -1,0 +1,51 @@
+[
+  {
+    "campaign_id": "camp_001_20260305",
+    "creator_id": "test_creator_001",
+    "creator_handle": "@test_creator",
+    "brand_name": "Pepper Row",
+    "brand_category": "Sustainable Fashion",
+    "campaign_start_date": "2026-03-05",
+    "campaign_end_date": "2026-03-19",
+    "campaign_status": "active",
+    "deal_terms": {
+      "compensation": 75000,
+      "currency": "NGN",
+      "content_requirements": "3 Instagram posts, 5 stories, 1 Reel",
+      "product_seeding": true,
+      "affiliate_link": true
+    },
+    "content_delivered": [
+      {
+        "content_type": "instagram_post",
+        "post_url": "https://instagram.com/p/test_post_1",
+        "delivery_date": "2026-03-05",
+        "status": "posted"
+      },
+      {
+        "content_type": "instagram_story",
+        "delivery_date": "2026-03-05",
+        "status": "posted",
+        "story_views": 3200
+      }
+    ],
+    "performance_metrics": {
+      "reach": 8500,
+      "engagement_rate": 8.2,
+      "total_engagements": 697,
+      "likes": 545,
+      "comments": 89,
+      "shares": 63,
+      "saves": 78,
+      "story_views": 3200,
+      "link_clicks": 234,
+      "affiliate_conversions": 12
+    },
+    "sdg_alignment": [
+      "SDG 12",
+      "SDG 13"
+    ],
+    "impact_score": 6.97,
+    "last_updated": "2026-03-05T21:21:48.238206Z"
+  }
+]

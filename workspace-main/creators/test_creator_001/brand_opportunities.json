@@ -1,0 +1,174 @@
+{
+  "creator_id": "test_creator_001",
+  "scouted_date": "2026-03-05",
+  "total_opportunities": 6,
+  "opportunities": [
+    {
+      "brand_name": "Pepper Row",
+      "brand_category": "Sustainable Fashion",
+      "contact_email": "info@pepperrow.com",
+      "website": "https://www.one30m.com/pepper-row/",
+      "instagram_handle": "@pepperrow",
+      "follower_count": 14000,
+      "sdg_alignment": ["SDG 12", "SDG 13"],
+      "relevance_score": 9.2,
+      "fit_score": 8.8,
+      "total_score": 9.0,
+      "typical_partnership_terms": {
+        "content_type": ["Instagram posts", "Stories", "Reels"],
+        "compensation_range": "₦50,000 - ₦150,000",
+        "product_seeding": true,
+        "affiliate_program": true,
+        "contract_length": "1-3 months"
+      },
+      "past_creator_collaborations": [
+        {
+          "creator_type": "Micro-influencers (10K-50K)",
+          "content_focus": "Sustainable fashion styling, artisanal craftsmanship",
+          "engagement_rate": "6-9%"
+        }
+      ],
+      "why_this_fits": "Nigerian-based sustainable fashion brand with strong SDG 12/13 alignment. Perfect match for creator's eco-conscious content and Port Harcourt location. Brand actively works with micro-creators in the 10K-50K range."
+    },
+    {
+      "brand_name": "Wardrobe Merchant",
+      "brand_category": "Sustainable Fashion",
+      "contact_email": "info@wardrobemerchant.com",
+      "website": "https://wardrobemerchant.com",
+      "instagram_handle": "@wardrobemerchant",
+      "sdg_alignment": ["SDG 12", "SDG 13"],
+      "relevance_score": 8.8,
+      "fit_score": 8.5,
+      "total_score": 8.6,
+      "typical_partnership_terms": {
+        "content_type": ["Instagram posts", "Stories", "Product reviews"],
+        "compensation_range": "₦40,000 - ₦120,000",
+        "product_seeding": true,
+        "affiliate_program": false,
+        "contract_length": "1-2 months"
+      },
+      "past_creator_collaborations": [
+        {
+          "creator_type": "Sustainability-focused creators",
+          "content_focus": "Ethical fashion, slow fashion movement",
+          "engagement_rate": "5-8%"
+        }
+      ],
+      "why_this_fits": "Lagos-based sustainable fashion brand focusing on ethical production. Strong alignment with creator's zero waste and eco-friendly messaging. Works with Nigerian creators specifically."
+    },
+    {
+      "brand_name": "This Is Us",
+      "brand_category": "Sustainable Fashion",
+      "contact_email": "hello@thisisus.ng",
+      "website": "https://thisisus.ng",
+      "instagram_handle": "@thisisus.ng",
+      "sdg_alignment": ["SDG 12", "SDG 13"],
+      "relevance_score": 8.5,
+      "fit_score": 8.2,
+      "total_score": 8.3,
+      "typical_partnership_terms": {
+        "content_type": ["Instagram posts", "Reels", "Stories"],
+        "compensation_range": "₦35,000 - ₦100,000",
+        "product_seeding": true,
+        "affiliate_program": true,
+        "contract_length": "1-3 months"
+      },
+      "past_creator_collaborations": [
+        {
+          "creator_type": "Nigerian micro-creators (5K-30K)",
+          "content_focus": "African sustainable fashion, local craftsmanship",
+          "engagement_rate": "6-10%"
+        }
+      ],
+      "why_this_fits": "Nigerian sustainable fashion brand with focus on local production and eco-friendly materials. Perfect for creator's audience interested in sustainable African fashion."
+    },
+    {
+      "brand_name": "Zero Waste MVMT",
+      "brand_category": "Eco-Friendly Products",
+      "contact_email": "hello@zerowastemvmt.com",
+      "website": "https://www.zerowastemvmt.com",
+      "instagram_handle": "@zerowastemvmt",
+      "sdg_alignment": ["SDG 12", "SDG 13", "SDG 14", "SDG 15"],
+      "relevance_score": 9.0,
+      "fit_score": 7.8,
+      "total_score": 8.3,
+      "typical_partnership_terms": {
+        "content_type": ["Instagram posts", "Reels", "Product reviews", "Tutorials"],
+        "compensation_range": "$200 - $800 (USD)",
+        "product_seeding": true,
+        "affiliate_program": true,
+        "contract_length": "1-6 months"
+      },
+      "past_creator_collaborations": [
+        {
+          "creator_type": "Sustainability influencers (10K-100K)",
+          "content_focus": "Zero waste lifestyle, plastic-free living",
+          "engagement_rate": "5-12%"
+        }
+      ],
+      "why_this_fits": "International zero waste brand with strong SDG alignment. While not Nigerian-based, they actively partner with African creators and have excellent affiliate terms. Perfect for creator's zero waste content focus."
+    },
+    {
+      "brand_name": "Package Free Shop",
+      "brand_category": "Zero Waste Products",
+      "contact_email": "hello@packagefreeshop.com",
+      "website": "https://packagefreeshop.com",
+      "instagram_handle": "@packagefreeshop",
+      "sdg_alignment": ["SDG 12", "SDG 13", "SDG 14"],
+      "relevance_score": 8.7,
+      "fit_score": 7.5,
+      "total_score": 8.0,
+      "typical_partnership_terms": {
+        "content_type": ["Instagram posts", "Reels", "Stories", "Product hauls"],
+        "compensation_range": "$150 - $600 (USD)",
+        "product_seeding": true,
+        "affiliate_program": true,
+        "contract_length": "1-4 months"
+      },
+      "past_creator_collaborations": [
+        {
+          "creator_type": "Eco-conscious creators (5K-50K)",
+          "content_focus": "Sustainable swaps, zero waste lifestyle",
+          "engagement_rate": "4-9%"
+        }
+      ],
+      "why_this_fits": "Leading zero waste e-commerce platform with extensive product range. Strong alignment with SDG 12/13. Works with international creators including African market."
+    },
+    {
+      "brand_name": "Jungle Culture",
+      "brand_category": "Eco-Friendly Products",
+      "contact_email": "hello@jungleculture.eco",
+      "website": "https://jungleculture.eco",
+      "instagram_handle": "@jungleculture.eco",
+      "sdg_alignment": ["SDG 12", "SDG 13", "SDG 15"],
+      "relevance_score": 8.2,
+      "fit_score": 7.8,
+      "total_score": 8.0,
+      "typical_partnership_terms": {
+        "content_type": ["Instagram posts", "Reels", "Product reviews"],
+        "compensation_range": "£100 - £400 (GBP)",
+        "product_seeding": true,
+        "affiliate_program": true,
+        "contract_length": "1-3 months"
+      },
+      "past_creator_collaborations": [
+        {
+          "creator_type": "Sustainability micro-influencers (8K-40K)",
+          "content_focus": "Eco-friendly products, sustainable living",
+          "engagement_rate": "6-11%"
+        }
+      ],
+      "why_this_fits": "Eco-friendly brand focused on sustainable products. While UK-based, they actively seek partnerships with African creators for market expansion. Strong SDG alignment."
+    }
+  ],
+  "scouting_notes": {
+    "methodology": "Searched for Nigerian and international sustainable brands aligned with SDG 12 (Responsible Consumption) and SDG 13 (Climate Action). Focused on brands that partner with micro-creators (10K-50K followers) in Nigeria.",
+    "key_findings": [
+      "Pepper Row is the strongest fit - Nigerian sustainable fashion brand with perfect SDG alignment and active micro-creator program",
+      "Wardrobe Merchant and This Is Us are excellent Nigerian alternatives with strong local focus",
+      "International brands (Zero Waste MVMT, Package Free Shop, Jungle Culture) offer good opportunities with better compensation but less local relevance",
+      "All identified brands have clear contact emails and documented creator partnership programs"
+    ],
+    "next_steps": "Proceed with outreach queue creation for top 3-4 brands based on scoring and creator preferences."
+  }
+}

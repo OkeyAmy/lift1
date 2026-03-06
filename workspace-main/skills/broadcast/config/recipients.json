@@ -1,0 +1,38 @@
+{
+  "whatsapp": {
+    "groups": [
+      {
+        "name": "Campaign Supporters",
+        "id": "GROUP_ID_HERE"
+      },
+      {
+        "name": "Volunteer Network", 
+        "id": "GROUP_ID_HERE"
+      }
+    ]
+  },
+  "email": {
+    "lists": [
+      {
+        "name": "Core Team",
+        "addresses": ["team@example.com"]
+      },
+      {
+        "name": "Partners",
+        "addresses": ["partner1@ngo.org", "partner2@org.com"]
+      }
+    ]
+  },
+  "telegram": {
+    "groups": [
+      {
+        "name": "Campaign Announcements",
+        "chat_id": "-1001234567890"
+      },
+      {
+        "name": "SDG Advocates",
+        "chat_id": "-1000987654321"
+      }
+    ]
+  }
+}

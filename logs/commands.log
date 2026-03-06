@@ -1,0 +1,6 @@
+{"timestamp":"2026-03-05T10:59:19.631Z","action":"new","sessionKey":"agent:main:main","senderId":"unknown","source":"gateway:sessions.reset"}
+{"timestamp":"2026-03-05T11:28:23.562Z","action":"reset","sessionKey":"agent:main:main","senderId":"unknown","source":"gateway:sessions.reset"}
+{"timestamp":"2026-03-05T13:44:30.337Z","action":"new","sessionKey":"agent:main:main","senderId":"openclaw-control-ui","source":"webchat"}
+{"timestamp":"2026-03-05T13:44:48.380Z","action":"new","sessionKey":"agent:main:main","senderId":"openclaw-control-ui","source":"webchat"}
+{"timestamp":"2026-03-05T16:25:49.688Z","action":"new","sessionKey":"agent:main:main","senderId":"openclaw-control-ui","source":"webchat"}
+{"timestamp":"2026-03-05T19:07:51.977Z","action":"new","sessionKey":"agent:main:main","senderId":"openclaw-control-ui","source":"webchat"}

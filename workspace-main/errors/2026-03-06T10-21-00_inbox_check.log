@@ -1,0 +1,7 @@
+[2026-03-06T10:21:00Z] inbox_check failed: Required skill 'creatorlift-deal-manager' not found in available agents.
+
+Available agents: ["main"]
+
+This check has been failing due to missing skill configuration. Please configure the required CreatorLift skills or update HEARTBEAT.md to remove this check.
+
+Rescheduling for next cycle.
